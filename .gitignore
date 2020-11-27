@@ -1,0 +1,12 @@
+# Build output
+/bin/
+/dist/
+
+# Local environment
+.env.development
+
+# IDE
+/.idea/
+
+# Test/coverage output
+/test/
